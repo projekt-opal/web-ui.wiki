@@ -1,3 +1,8 @@
+## Node installation
+
+See: https://github.com/nodesource/distributions
+
+
 ## Setup
 
 The *OPAL web-ui* requires a running *[OPAL webservice](https://github.com/projekt-opal/web-service)*, which provides the data to display.
